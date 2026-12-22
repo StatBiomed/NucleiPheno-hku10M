@@ -2,6 +2,7 @@
 scripts/local_paths.yaml
 exports/
 *.h5ad
+internal_notes.md
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
