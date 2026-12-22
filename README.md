@@ -130,4 +130,4 @@ server and are not stored in this repository.
 
 ## 📬 Contact
 
-Lingyu Li, Yuanhua Huang (StatBiomed)
+Lingyu Li ([lingyuli@hku.hk](mailto:lingyuli@hku.hk)), Yuanhua Huang ([yuanhua@hku.hk](mailto:yuanhua@hku.hk)) — StatBiomed
