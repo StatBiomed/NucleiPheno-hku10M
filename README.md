@@ -106,6 +106,23 @@ The figure shows L1 `Tumor` as "Tumor_epi" — please write `Tumor` in your file
 
 You can use any method and any marker list — just describe it briefly with your submission.
 
+### 🔗 How this relates to other reference atlases
+
+Our hierarchy isn't built in isolation — it's cross-walked against two external, published cell-type
+references, so classes here can be related back to the wider field:
+
+- [**PANGEA**](https://pangeapy.org/) — a pan-cancer atlas with 32 broad / 165 fine cell types (no
+  tumour class; malignant cells are excluded when building the atlas). Mapping:
+  [`NucleiPheno_vs_PANGEA_2026-12-22.xlsx`](NucleiPheno_vs_PANGEA_2026-12-22.xlsx).
+- [**Pan-human Azimuth v1.1**](https://apps.humanatlas.io/kg-explorer/ctann/pan-human-azimuth/v1.1) —
+  the Human Reference Atlas's organism-wide reference (446 labels mapped to Cell Ontology terms).
+  This is the model behind the automatic `azimuth_*` labels on several datasets above. Crosswalk:
+  [`pan-human-azimuth-crosswalk.xlsx`](pan-human-azimuth-crosswalk.xlsx); our mapping against it:
+  [`NucleiPheno_vs_PanHumanAzimuth_2026-12-22.xlsx`](NucleiPheno_vs_PanHumanAzimuth_2026-12-22.xlsx).
+
+These aren't needed to submit annotations — they're here for anyone who wants to see how our classes
+line up with other atlases, and to guide future revisions of the hierarchy itself.
+
 ## 📤 How to submit
 
 Submit one CSV per dataset, named `<dataset_id>__<your_name>.csv`:
