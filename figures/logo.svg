@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="560" height="125" role="img" aria-label="NucleiPheno-hku10M logo">
+  <title>NucleiPheno-hku10M</title>
+
+  <!-- nucleus mark: outer membrane + five chromatin dots, one per L0 class -->
+  <circle cx="100" cy="100" r="74" fill="#ffffff" stroke="#1b2a4a" stroke-width="6"/>
+  <circle cx="74"  cy="72"  r="15" fill="#d6473f"/>  <!-- Epithelial -->
+  <circle cx="132" cy="68"  r="15" fill="#2f6fb0"/>  <!-- Immune -->
+  <circle cx="62"  cy="128" r="15" fill="#4f9d54"/>  <!-- Stromal -->
+  <circle cx="128" cy="132" r="15" fill="#e2912b"/>  <!-- Endothelial -->
+  <circle cx="100" cy="102" r="15" fill="#7c4fa0"/>  <!-- Neural -->
+
+  <text x="210" y="98" font-family="Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#1b2a4a">NucleiPheno<tspan fill="#5a6b85" font-weight="500">-hku10M</tspan></text>
+  <text x="212" y="136" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#5a6b85">10,000,000 cells &#183; one hierarchy &#183; one H&amp;E</text>
+</svg>

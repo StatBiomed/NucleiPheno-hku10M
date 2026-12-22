@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧬 NucleiPheno-hku10M
+<img src="figures/logo.svg" width="560" alt="NucleiPheno-hku10M logo"/>
 
 ### A pan-cancer, cross-platform cell-labelling challenge
 
@@ -11,6 +11,10 @@
 ![Datasets](https://img.shields.io/badge/datasets-18-orange)
 ![Hierarchy](https://img.shields.io/badge/hierarchy-5_L0_%2F_10_L1_%2F_22_L2-9cf)
 ![License](https://img.shields.io/badge/license-per--dataset-lightgrey)
+
+<br/>
+
+A project by [<img src="figures/statbiomed_logo.png" width="200" alt="StatBiomed Lab" valign="middle"/>](https://statbiomed.github.io/), HKU
 
 </div>
 
@@ -130,4 +134,4 @@ server and are not stored in this repository.
 
 ## 📬 Contact
 
-Lingyu Li ([lingyuli@hku.hk](mailto:lingyuli@hku.hk)), Yuanhua Huang ([yuanhua@hku.hk](mailto:yuanhua@hku.hk)) — StatBiomed
+Lingyu Li ([lingyuli@hku.hk](mailto:lingyuli@hku.hk)), Yuanhua Huang ([yuanhua@hku.hk](mailto:yuanhua@hku.hk)) — [StatBiomed](https://statbiomed.github.io/)
