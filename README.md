@@ -84,6 +84,38 @@ The figure shows L1 `Tumor` as "Tumor_epi". Please write `Tumor` in your files.
 
 You can use any method and any marker list. Please describe them briefly with your submission.
 
+## Comparison with PANGEA
+
+**Status (2026-12-22):** matched our `L0`/`L1`/`L2` hierarchy against PANGEA's public model file (class
+names taken directly from it). PANGEA's two levels have 32 broad classes and 165 subtypes, matching
+the counts given in the PANGEA paper.
+
+PANGEA has two levels, not three, and drops malignant cells when building the atlas, so it has no
+tumor class at all. Splitting tumors by lineage (`Tumor`, `Tumor_str`, `Tumor_neural`) is the biggest
+structural difference between the two hierarchies.
+
+Of our 22 L2 classes:
+
+- **15 map to a PANGEA class.** 3 are exact one-to-one matches (`Plasma`, `Neutrophil`,
+  `Myoepithelial`); the other 12 are coarser than PANGEA's subtypes.
+- **4 have no PANGEA counterpart**, because PANGEA excludes malignant cells: `DCIS`, `Tumor`,
+  `Tumor_str`, `Tumor_neural`.
+- **3 are ambiguous**: `Injury_epithelial`, `Myofibroblast`, `Stromal`.
+- **PANGEA has classes we don't**, mainly `Mural` (pericyte, smooth muscle), `Mast`, and `Melanocyte`.
+
+The full mapping is in [`NucleiPheno_vs_PANGEA_2026-12-22.xlsx`](NucleiPheno_vs_PANGEA_2026-12-22.xlsx).
+
+### Open questions for the next hierarchy revision
+
+1. **Add `Mural`.** PANGEA and Azimuth both have this class, and some of our cohorts already carry
+   raw pericyte/smooth-muscle labels that are currently discarded as `Other`. The strongest candidate
+   for the next change.
+2. **Rename `T_cell` to `T_NK`.** Name only; no re-annotation needed.
+3. **Split `Neural` into neuron and glia.** Needs normal-brain annotations first, which we don't have
+   yet.
+4. **Clarify the `Fibroblast` / `Myofibroblast` / `Stromal` boundary.** The three overlap, and without
+   a clearer rule different annotators will draw the line differently.
+
 ## How to submit
 
 Submit one CSV per dataset, named `<dataset_id>__<your_name>.csv`:
