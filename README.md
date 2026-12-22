@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="figures/logo.svg" width="560" alt="NucleiPheno-hku10M logo"/>
+<img src="figures/logo.svg" width="440" alt="NucleiPheno-hku10M logo"/>
 
 ### A pan-cancer, cross-platform cell-labelling challenge
 
@@ -26,13 +26,8 @@ platforms (CODEX, Xenium, Visium HD, Atera) and across cancers.
 
 ## 🎯 The goal
 
-<div align="center">
-
-| 🧫 Target | 📦 Candidate datasets | 🔬 Sections / cores | 🧮 Candidate cells |
-|:---:|:---:|:---:|:---:|
-| **10,000,000** labelled cells | **18** | **1,075** | **~11.4 M** |
-
-</div>
+Our goal is to label **10 million cells**. The 18 candidate datasets cover
+**1,075 sections or cores** and approximately **11.4 million cells**.
 
 > **Status (2026-12-22):** the dataset list and the hierarchy are ready for comments. The matrices
 > are being prepared.
@@ -44,29 +39,30 @@ CODEX gives protein marker intensities, not counts (~6.2 M cells) — methods bu
 don't apply directly. You do not need the images to annotate; cell IDs and coordinates are enough
 to link every label back to its nucleus.
 
-| Dataset | Priority | Platform | Tissue | Matrix | Sections | Cells |
-|---|---|---|---|---|---|---|
-| `codex_gist_s1167` | 🔴 A | CODEX (s1167 TMA) | GIST | protein intensity | 550 | 1,785,460 |
-| `xenium_crc_oliveira` | 🔴 A | Xenium + Visium HD | CRC (Oliveira) | RNA counts | 3 | 494,004 |
-| `visiumhd_glioma_tang` | 🔴 A | Visium HD (single nucleus) + microscope H&E | IDH-mutant astrocytoma (Wang lab) | RNA counts | 2 | 175,210 |
-| `atera_breast_dcis` | 🔴 A | Atera WTA | Breast (DCIS) | RNA counts | 1 | 167,533 |
-| `atera_cervix_scc` | 🔴 A | Atera WTA | Cervix (SCC) | RNA counts | 1 | 712,393 |
-| `xenium_pancreas` | 🔴 A | Xenium | Pancreas | RNA counts | 1 | 190,961 |
-| `xenium5k_ovary` | 🔴 A | Xenium Prime 5K | Ovary | RNA counts | 1 | 406,611 |
-| `xenium5k_lymphnode` | 🔴 A | Xenium Prime 5K | Lymph node (reactive) | RNA counts | 1 | 708,979 |
-| `atera_breast_tnbc_ff` | 🔴 A | Atera WTA (fresh frozen) | Breast (TNBC, IDC; after paclitaxel) | RNA counts | 1 | 485,985 |
-| `atera_crc_ff` | 🔴 A | Atera WTA (fresh frozen) | CRC (adenocarcinoma) | RNA counts | 1 | 446,777 |
-| `codex_pdac_s1167` | 🟡 B | CODEX (s1167 TMA) | PDAC | protein intensity | 278 | 1,504,982 |
-| `codex_hcc_s4769` | 🟡 B | CODEX | HCC (ICI cohort) | protein intensity | 36 | 1,095,779 |
-| `xenium_breast_janesick` | 🟡 B | Xenium | Breast (Janesick) | RNA counts | 2 | 264,518 |
-| `xenium_lung_fibrosis` | 🟡 B | Xenium | Lung fibrosis (IPF atlas) | RNA counts | 25 | 637,738 |
-| `codex_crc_schurch` | 🟡 B | CODEX (SPORA) | CRC TMA (Schürch) | protein intensity | 140 | 205,264 |
-| `codex_glioma_hoefflin` | 🟡 B | CODEX (SPORA) | IDH-mutant glioma (Hoefflin) | protein intensity | 30 | 1,633,273 |
-| `atera_brain_normal_ff` | 🟡 B | Atera WTA (fresh frozen) | Normal brain (hippocampus) | RNA counts | 1 | 91,431 |
-| `atera_kidney_normal` | 🟡 B | Atera WTA (FFPE) | Normal kidney | RNA counts | 1 | 399,120 |
+| Dataset | Pri. | Platform | Tissue | Data | Sec. | Cells |
+|---|:---:|---|---|---|---:|---:|
+| `codex_gist_s1167` | A | CODEX (s1167 TMA) | GIST | Protein | 550 | 1,785,460 |
+| `xenium_crc_oliveira` | A | Xenium + Visium HD | CRC (Oliveira) | RNA | 3 | 494,004 |
+| `visiumhd_glioma_tang` | A | Visium HD (single nucleus) + microscope H&E | IDH-mutant astrocytoma (Wang lab) | RNA | 2 | 175,210 |
+| `atera_breast_dcis` | A | Atera WTA | Breast (DCIS) | RNA | 1 | 167,533 |
+| `atera_cervix_scc` | A | Atera WTA | Cervix (SCC) | RNA | 1 | 712,393 |
+| `xenium_pancreas` | A | Xenium | Pancreas | RNA | 1 | 190,961 |
+| `xenium5k_ovary` | A | Xenium Prime 5K | Ovary | RNA | 1 | 406,611 |
+| `xenium5k_lymphnode` | A | Xenium Prime 5K | Lymph node (reactive) | RNA | 1 | 708,979 |
+| `atera_breast_tnbc_ff` | A | Atera WTA (fresh frozen) | Breast (TNBC, IDC; after paclitaxel) | RNA | 1 | 485,985 |
+| `atera_crc_ff` | A | Atera WTA (fresh frozen) | CRC (adenocarcinoma) | RNA | 1 | 446,777 |
+| `codex_pdac_s1167` | B | CODEX (s1167 TMA) | PDAC | Protein | 278 | 1,504,982 |
+| `codex_hcc_s4769` | B | CODEX | HCC (ICI cohort) | Protein | 36 | 1,095,779 |
+| `xenium_breast_janesick` | B | Xenium | Breast (Janesick) | RNA | 2 | 264,518 |
+| `xenium_lung_fibrosis` | B | Xenium | Lung fibrosis (IPF atlas) | RNA | 25 | 637,738 |
+| `codex_crc_schurch` | B | CODEX (SPORA) | CRC TMA (Schürch) | Protein | 140 | 205,264 |
+| `codex_glioma_hoefflin` | B | CODEX (SPORA) | IDH-mutant glioma (Hoefflin) | Protein | 30 | 1,633,273 |
+| `atera_brain_normal_ff` | B | Atera WTA (fresh frozen) | Normal brain (hippocampus) | RNA | 1 | 91,431 |
+| `atera_kidney_normal` | B | Atera WTA (FFPE) | Normal kidney | RNA | 1 | 399,120 |
 
-- 🔴 **Priority A** (~5.6 M cells): labels are missing, weak, transferred or vendor clusters. Start here.
-- 🟡 **Priority B** (~5.8 M cells): labels are already consistent, or the tissue is normal.
+- **Pri.** = priority. **Sec.** = number of sections or cores.
+- **Priority A** (~5.6 M cells): labels are missing, weak, transferred or vendor clusters. Start here.
+- **Priority B** (~5.8 M cells): labels are already consistent, or the tissue is normal.
 - For the four new Atera datasets (breast TNBC, CRC, brain, kidney), the cell count is the number of cells 10x detected. For the others it is the number of cells on the H&E.
 - Full details, including source and access: [`datasets.csv`](datasets.csv).
 
@@ -77,7 +73,7 @@ lineage: `Tumor` (epithelial), `Tumor_str` (stromal) and `Tumor_neural` (neural)
 
 <div align="center">
 
-![Cell type hierarchy](figures/cell_type_hierarchy.png)
+<a href="figures/cell_type_hierarchy.png"><img src="figures/cell_type_hierarchy.png" width="620" alt="Cell type hierarchy"/></a>
 
 </div>
 
@@ -87,7 +83,7 @@ The figure shows L1 `Tumor` as "Tumor_epi" — please write `Tumor` in your file
 | L0 | L1 | L2 |
 |---|---|---|
 | Epithelial | Tumor | DCIS, Tumor |
-| Epithelial | Epithelial | Alveolar, Epithelial, Injury_epithelial, Myoepithelial |
+| Epithelial | Epithelial | Alveolar, Epithelial,<br>Injury_epithelial, Myoepithelial |
 | Immune | T_cell | CD4_T, CD8_T, Tregs, NK |
 | Immune | B_Plasma | B_cell, Plasma |
 | Immune | Myeloid | DC, Macrophage, Neutrophil |
@@ -106,24 +102,29 @@ The figure shows L1 `Tumor` as "Tumor_epi" — please write `Tumor` in your file
 
 You can use any method and any marker list — just describe it briefly with your submission.
 
-### 🔗 How this relates to other reference atlases
+### 🔗 Reference atlases
 
-Our hierarchy isn't built in isolation — it's cross-walked against two external, published cell-type
-references, so classes here can be related back to the wider field:
+Use [our hierarchy](cell_type_hierarchy.csv) for submissions. The comparisons below are optional
+and show how our classes relate to two external atlases.
 
-- [**PANGEA**](https://pangeapy.org/) — a pan-cancer atlas with 32 broad / 165 fine cell types (no
-  tumour class; malignant cells are excluded when building the atlas). Paper:
-  [Nature Methods (2026)](https://www.nature.com/articles/s41592-026-03295-4). Mapping:
-  [`NucleiPheno_vs_PANGEA_2026-12-22.xlsx`](NucleiPheno_vs_PANGEA_2026-12-22.xlsx).
-- [**Pan-human Azimuth v1.1**](https://apps.humanatlas.io/kg-explorer/ctann/pan-human-azimuth/v1.1) —
-  the Human Reference Atlas's organism-wide reference (446 labels mapped to Cell Ontology terms).
-  This is the model behind the automatic `azimuth_*` labels on several datasets above. Paper:
-  [bioRxiv (2026)](https://www.biorxiv.org/content/10.64898/2026.07.16.738997v1.full). Crosswalk:
-  [`pan-human-azimuth-crosswalk.xlsx`](pan-human-azimuth-crosswalk.xlsx); our mapping against it:
-  [`NucleiPheno_vs_PanHumanAzimuth_2026-12-22.xlsx`](NucleiPheno_vs_PanHumanAzimuth_2026-12-22.xlsx).
+**[PANGEA](https://pangeapy.org/)**
 
-These aren't needed to submit annotations — they're here for anyone who wants to see how our classes
-line up with other atlases, and to guide future revisions of the hierarchy itself.
+32 broad and 165 fine cell types across cancers, excluding malignant cells.
+
+[Nature Methods (2026)](https://www.nature.com/articles/s41592-026-03295-4) · [PANGEA comparison (XLSX)](NucleiPheno_vs_PANGEA_2026-12-22.xlsx)
+
+**[Pan-human Azimuth v1.1](https://apps.humanatlas.io/kg-explorer/ctann/pan-human-azimuth/v1.1)**
+
+446 labels across tissues, used for automatic `azimuth_*` annotations in several datasets above.
+
+[bioRxiv (2026)](https://www.biorxiv.org/content/10.64898/2026.07.16.738997v1.full) · [Azimuth comparison (XLSX)](NucleiPheno_vs_PanHumanAzimuth_2026-12-22.xlsx)
+
+#### Looking up Cell Ontology terms
+
+The [Pan-human Azimuth crosswalk (CSV)](pan-human-azimuth-crosswalk.csv) maps 446 unique
+Azimuth labels (`Annotation_Label`) to 217 distinct Cell Ontology IDs (`CL_ID`). The first row
+contains the column names. Check `CL_Match` before treating a label as equivalent to an ontology
+term. Only 192 mappings are exact, while 253 are narrower and 1 is broader.
 
 ## 📤 How to submit
 
@@ -132,9 +133,9 @@ Submit one CSV per dataset, named `<dataset_id>__<your_name>.csv`:
 | Column | Required | Content |
 |---|---|---|
 | `cell_id` | yes | Unchanged from the matrix |
-| `L0`, `L1`, `L2` | yes | Class names, broad/coarse/fine; L1 and L2 can be empty |
+| `L0`, `L1`, `L2` | yes | Broad, coarse and fine labels.<br>L1 and L2 can be empty. |
 | `confidence` | no | 0 to 1 |
-| `note` | no | Free text, e.g. the cell type behind `Other` |
+| `note` | no | Free text, e.g. the cell type<br>behind `Other` |
 
 ```csv
 cell_id,L0,L1,L2,confidence,note
