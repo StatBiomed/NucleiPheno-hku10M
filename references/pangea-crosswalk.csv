@@ -1,0 +1,198 @@
+Organ_Level,Organ_ID,Annotation_Label,CL_Label,CL_ID,CL_Match
+body_proper,UBERON:0013702,Astrocyte,astrocyte,CL:0000127,skos:exactMatch
+body_proper,UBERON:0013702,B_GC,germinal center B cell,CL:0000844,skos:exactMatch
+body_proper,UBERON:0013702,B_mature,mature B cell:non-GC,CL:0000785,skos:narrowMatch
+body_proper,UBERON:0013702,B_progenitor,lymphocyte of B lineage:progenitor,CL:0000945,skos:narrowMatch
+body_proper,UBERON:0013702,Ciliated,ciliated epithelial cell,CL:0000067,skos:exactMatch
+body_proper,UBERON:0013702,Dendritic_classical,conventional dendritic cell,CL:0000990,skos:exactMatch
+body_proper,UBERON:0013702,Dendritic_plasmacytoid,plasmacytoid dendritic cell,CL:0000784,skos:exactMatch
+body_proper,UBERON:0013702,Ductal,epithelial cell:ductal,CL:0000066,skos:narrowMatch
+body_proper,UBERON:0013702,Endothelial,endothelial cell,CL:0000115,skos:exactMatch
+body_proper,UBERON:0013702,Erythroid,erythroid lineage cell,CL:0000764,skos:exactMatch
+body_proper,UBERON:0013702,Fibroblast,fibroblast,CL:0000057,skos:exactMatch
+body_proper,UBERON:0013702,Hematopoietic,hematopoietic precursor cell,CL:0008001,skos:exactMatch
+body_proper,UBERON:0013702,Hepatocyte,hepatocyte,CL:0000182,skos:exactMatch
+body_proper,UBERON:0013702,Macrophage,macrophage,CL:0000235,skos:exactMatch
+body_proper,UBERON:0013702,Mast&Basophil,myeloid leukocyte:mast cell/basophil,CL:0000766,skos:narrowMatch
+body_proper,UBERON:0013702,Melanocyte,melanocyte,CL:0000148,skos:exactMatch
+body_proper,UBERON:0013702,Monocyte,monocyte,CL:0000576,skos:exactMatch
+body_proper,UBERON:0013702,Muller,Mueller cell,CL:0000636,skos:exactMatch
+body_proper,UBERON:0013702,Mural,mural cell,CL:0008034,skos:exactMatch
+body_proper,UBERON:0013702,Neuron_bipolar,retinal bipolar neuron,CL:0000748,skos:exactMatch
+body_proper,UBERON:0013702,Neuron_excitatory,neuron:excitatory,CL:0000540,skos:narrowMatch
+body_proper,UBERON:0013702,Neuron_inhibitory,neuron:inhibitory,CL:0000540,skos:narrowMatch
+body_proper,UBERON:0013702,Neutrophil,neutrophil,CL:0000775,skos:exactMatch
+body_proper,UBERON:0013702,Oligodendrocyte_mature,oligodendrocyte,CL:0000128,skos:exactMatch
+body_proper,UBERON:0013702,Oligodendrocyte_progenitor,oligodendrocyte precursor cell,CL:0002453,skos:exactMatch
+body_proper,UBERON:0013702,Plasma,plasma cell,CL:0000786,skos:exactMatch
+body_proper,UBERON:0013702,Platelet,platelet,CL:0000233,skos:exactMatch
+body_proper,UBERON:0013702,Rod,retinal rod cell,CL:0000604,skos:exactMatch
+body_proper,UBERON:0013702,Schwann,Schwann cell,CL:0002573,skos:exactMatch
+body_proper,UBERON:0013702,Spermatocyte,spermatocyte,CL:0000017,skos:exactMatch
+body_proper,UBERON:0013702,Squamous,epithelial cell:squamous,CL:0000066,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK,lymphocyte:T/NK,CL:0000542,skos:narrowMatch
+body_proper,UBERON:0013702,B_mature|CCL4,mature B cell:CCL4,CL:0000785,skos:narrowMatch
+body_proper,UBERON:0013702,B_mature|EGR,mature B cell:EGR,CL:0000785,skos:narrowMatch
+body_proper,UBERON:0013702,B_mature|GBP,mature B cell:GBP,CL:0000785,skos:narrowMatch
+body_proper,UBERON:0013702,B_mature|HSP,mature B cell:HSP,CL:0000785,skos:narrowMatch
+body_proper,UBERON:0013702,B_mature|ISG,mature B cell:ISG,CL:0000785,skos:narrowMatch
+body_proper,UBERON:0013702,B_mature|Memory_atypical,memory B cell:atypical,CL:0000787,skos:narrowMatch
+body_proper,UBERON:0013702,B_mature|Memory_switched,class switched memory B cell,CL:0000972,skos:exactMatch
+body_proper,UBERON:0013702,B_mature|Memory_unswitched,unswitched memory B cell,CL:0000970,skos:exactMatch
+body_proper,UBERON:0013702,B_mature|Naive,naive B cell,CL:0000788,skos:exactMatch
+body_proper,UBERON:0013702,Dendritic_classical|ACY3,conventional dendritic cell:ACY3,CL:0000990,skos:narrowMatch
+body_proper,UBERON:0013702,Dendritic_classical|AS-DC,"Axl+ dendritic cell, human",CL:0017009,skos:exactMatch
+body_proper,UBERON:0013702,Dendritic_classical|CXCL9,conventional dendritic cell:CXCL9,CL:0000990,skos:narrowMatch
+body_proper,UBERON:0013702,Dendritic_classical|DC1,CD141-positive myeloid dendritic cell,CL:0002394,skos:exactMatch
+body_proper,UBERON:0013702,Dendritic_classical|DC2,CD1c-positive myeloid dendritic cell,CL:0002399,skos:exactMatch
+body_proper,UBERON:0013702,Dendritic_classical|DC3,conventional dendritic cell:DC3,CL:0000990,skos:narrowMatch
+body_proper,UBERON:0013702,Dendritic_classical|EGR,conventional dendritic cell:EGR,CL:0000990,skos:narrowMatch
+body_proper,UBERON:0013702,Dendritic_classical|EREG,conventional dendritic cell:EREG,CL:0000990,skos:narrowMatch
+body_proper,UBERON:0013702,Dendritic_classical|FCGR3A,conventional dendritic cell:FCGR3A,CL:0000990,skos:narrowMatch
+body_proper,UBERON:0013702,Dendritic_classical|HSP,conventional dendritic cell:HSP,CL:0000990,skos:narrowMatch
+body_proper,UBERON:0013702,Dendritic_classical|ISG,conventional dendritic cell:ISG,CL:0000990,skos:narrowMatch
+body_proper,UBERON:0013702,Dendritic_classical|LAMP3,conventional dendritic cell:LAMP3,CL:0000990,skos:narrowMatch
+body_proper,UBERON:0013702,Dendritic_classical|Langerhans,Langerhans cell,CL:0000453,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|AT0,pulmonary alveolar epithelial cell:AT0,CL:0000322,skos:narrowMatch
+body_proper,UBERON:0013702,Ductal|AT1,pulmonary alveolar type 1 cell,CL:0002062,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|AT2,pulmonary alveolar type 2 cell,CL:0002063,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|BEST4,BEST4+ enterocyte,CL:4030026,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|Club,club cell,CL:0000158,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|Collecting-duct,kidney collecting duct cell,CL:1001225,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|Colonocyte,colonocyte,CL:1000347,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|Conjunctival,conjunctival epithelial cell,CL:1000432,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|DEFB4A,epithelial cell:DEFB4A,CL:0000066,skos:narrowMatch
+body_proper,UBERON:0013702,Ductal|Enterocyte,enterocyte,CL:0000584,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|Ependymal,ependymal cell,CL:0000065,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|Gastric,epithelial cell of stomach,CL:0002178,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|Gastrointestinal_common,epithelial cell of alimentary canal:gastrointestinal common,CL:0002251,skos:narrowMatch
+body_proper,UBERON:0013702,Ductal|Gingival,gingival epithelial cell,CL:0002621,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|Gland_CA6,glandular secretory epithelial cell:CA6,CL:0000150,skos:narrowMatch
+body_proper,UBERON:0013702,Ductal|Gland_LTF,glandular secretory epithelial cell:LTF,CL:0000150,skos:narrowMatch
+body_proper,UBERON:0013702,Ductal|Gland_MUCL1,glandular secretory epithelial cell:MUCL1,CL:0000150,skos:narrowMatch
+body_proper,UBERON:0013702,Ductal|Gland_SOX17,glandular secretory epithelial cell:SOX17,CL:0000150,skos:narrowMatch
+body_proper,UBERON:0013702,Ductal|Goblet,goblet cell,CL:0000160,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|Ionocyte,ionocyte,CL:0005006,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|KLK7,epithelial cell:KLK7,CL:0000066,skos:narrowMatch
+body_proper,UBERON:0013702,Ductal|Pancreatobiliary_acinar,pancreatic acinar cell,CL:0002064,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|Pancreatobiliary_ductal,duct epithelial cell:pancreatobiliary,CL:0000068,skos:narrowMatch
+body_proper,UBERON:0013702,Ductal|Proximal-tubule,epithelial cell of proximal tubule,CL:0002306,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|Submucosal_mucous,mucus secreting cell:submucosal gland,CL:0000319,skos:narrowMatch
+body_proper,UBERON:0013702,Ductal|Submucosal_serous,serous secreting cell:submucosal gland,CL:0000313,skos:narrowMatch
+body_proper,UBERON:0013702,Ductal|Thick-ascending,kidney loop of Henle thick ascending limb epithelial cell,CL:1001106,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|Trophoblast_extravillous,extravillous trophoblast,CL:0008036,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|Trophoblast_villous,placental villous trophoblast,CL:2000060,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|Tuft,tuft cell,CL:0002204,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|Urothelial,urothelial cell,CL:0000731,skos:exactMatch
+body_proper,UBERON:0013702,Ductal|thin-limb,kidney loop of Henle epithelial cell:thin limb,CL:1000909,skos:narrowMatch
+body_proper,UBERON:0013702,Endothelial|Arterial,endothelial cell of artery,CL:1000413,skos:exactMatch
+body_proper,UBERON:0013702,Endothelial|BMP4,endothelial cell:BMP4,CL:0000115,skos:narrowMatch
+body_proper,UBERON:0013702,Endothelial|CXCR4,endothelial cell:CXCR4,CL:0000115,skos:narrowMatch
+body_proper,UBERON:0013702,Endothelial|Capillary_BBB,brain microvascular endothelial cell:capillary blood-brain barrier,CL:2000044,skos:narrowMatch
+body_proper,UBERON:0013702,Endothelial|Capillary_activated,capillary endothelial cell:activated,CL:0002144,skos:narrowMatch
+body_proper,UBERON:0013702,Endothelial|Capillary_aerocyte,alveolar capillary type 2 endothelial cell,CL:4028003,skos:exactMatch
+body_proper,UBERON:0013702,Endothelial|Capillary_general,capillary endothelial cell:general,CL:0002144,skos:narrowMatch
+body_proper,UBERON:0013702,Endothelial|Lymphatic_HGF,endothelial cell of lymphatic vessel:HGF,CL:0002138,skos:narrowMatch
+body_proper,UBERON:0013702,Endothelial|Lymphatic_LYVE1,endothelial cell of lymphatic vessel:LYVE1,CL:0002138,skos:narrowMatch
+body_proper,UBERON:0013702,Endothelial|Sinusoidal,endothelial cell of sinusoid,CL:0002262,skos:exactMatch
+body_proper,UBERON:0013702,Endothelial|Venous_C7,vein endothelial cell:C7,CL:0002543,skos:narrowMatch
+body_proper,UBERON:0013702,Endothelial|Venous_CXCL10,vein endothelial cell:CXCL10,CL:0002543,skos:narrowMatch
+body_proper,UBERON:0013702,Endothelial|Venous_DPEP1,vein endothelial cell:DPEP1,CL:0002543,skos:narrowMatch
+body_proper,UBERON:0013702,Endothelial|Venous_ISG,vein endothelial cell:ISG,CL:0002543,skos:narrowMatch
+body_proper,UBERON:0013702,Endothelial|Venous_activated,vein endothelial cell:activated,CL:0002543,skos:narrowMatch
+body_proper,UBERON:0013702,Endothelial|Venous_general,vein endothelial cell:general,CL:0002543,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|ADAMDEC1,fibroblast:ADAMDEC1,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|Alveolar,fibroblast of lung:alveolar,CL:0002553,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|CCL19,fibroblast:CCL19,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|CD36,fibroblast:CD36,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|CLDN1,fibroblast:CLDN1,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|CLEC14A,fibroblast:CLEC14A,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|COCH,fibroblast:COCH,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|COX15,fibroblast:COX15,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|CST2,fibroblast:CST2,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|Chondrocyte,chondrocyte,CL:0000138,skos:exactMatch
+body_proper,UBERON:0013702,Fibroblast|Corneal,keratocyte,CL:0002363,skos:exactMatch
+body_proper,UBERON:0013702,Fibroblast|Dermal-sheath,fibroblast of dermis:dermal sheath,CL:0002551,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|GREM2,fibroblast:GREM2,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|HSP,fibroblast:HSP,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|IL24,fibroblast:IL24,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|IL6,fibroblast:IL6,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|ISG,fibroblast:ISG,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|ITGB8,fibroblast:ITGB8,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|KLK1,fibroblast:KLK1,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|LRRC15,fibroblast:LRRC15,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|NRG1,fibroblast:NRG1,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|SYT1,fibroblast:SYT1,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Fibroblast|Satellite,skeletal muscle satellite cell,CL:0000594,skos:exactMatch
+body_proper,UBERON:0013702,Fibroblast|Universal,fibroblast:Universal,CL:0000057,skos:narrowMatch
+body_proper,UBERON:0013702,Macrophage|Alveolar,alveolar macrophage,CL:0000583,skos:exactMatch
+body_proper,UBERON:0013702,Macrophage|CX3CR1,macrophage:CX3CR1,CL:0000235,skos:narrowMatch
+body_proper,UBERON:0013702,Macrophage|EREG,macrophage:EREG,CL:0000235,skos:narrowMatch
+body_proper,UBERON:0013702,Macrophage|HSP,macrophage:HSP,CL:0000235,skos:narrowMatch
+body_proper,UBERON:0013702,Macrophage|ISG,macrophage:ISG,CL:0000235,skos:narrowMatch
+body_proper,UBERON:0013702,Macrophage|LYVE1,macrophage:LYVE1,CL:0000235,skos:narrowMatch
+body_proper,UBERON:0013702,Macrophage|MATK,macrophage:MATK,CL:0000235,skos:narrowMatch
+body_proper,UBERON:0013702,Monocyte|Classical_CCL4,classical monocyte:CCL4,CL:0000860,skos:narrowMatch
+body_proper,UBERON:0013702,Monocyte|Classical_FABP5,classical monocyte:FABP5,CL:0000860,skos:narrowMatch
+body_proper,UBERON:0013702,Monocyte|Classical_IL1R2,classical monocyte:IL1R2,CL:0000860,skos:narrowMatch
+body_proper,UBERON:0013702,Monocyte|Classical_general,classical monocyte:general,CL:0000860,skos:narrowMatch
+body_proper,UBERON:0013702,Monocyte|HSP,monocyte:HSP,CL:0000576,skos:narrowMatch
+body_proper,UBERON:0013702,Monocyte|ISG,monocyte:ISG,CL:0000576,skos:narrowMatch
+body_proper,UBERON:0013702,Monocyte|Intermediate,intermediate monocyte,CL:0002393,skos:exactMatch
+body_proper,UBERON:0013702,Monocyte|Non-classical,non-classical monocyte,CL:0000875,skos:exactMatch
+body_proper,UBERON:0013702,Mural|CD36,mural cell:CD36,CL:0008034,skos:narrowMatch
+body_proper,UBERON:0013702,Mural|FGF7,mural cell:FGF7,CL:0008034,skos:narrowMatch
+body_proper,UBERON:0013702,Mural|ISG,mural cell:ISG,CL:0008034,skos:narrowMatch
+body_proper,UBERON:0013702,Mural|LAMC3,mural cell:LAMC3,CL:0008034,skos:narrowMatch
+body_proper,UBERON:0013702,Mural|RERGL,mural cell:RERGL,CL:0008034,skos:narrowMatch
+body_proper,UBERON:0013702,Mural|ROBO2,mural cell:ROBO2,CL:0008034,skos:narrowMatch
+body_proper,UBERON:0013702,Mural|SPINT2,mural cell:SPINT2,CL:0008034,skos:narrowMatch
+body_proper,UBERON:0013702,Mural|TNFAIP6,mural cell:TNFAIP6,CL:0008034,skos:narrowMatch
+body_proper,UBERON:0013702,Squamous|Basal,basal cell,CL:0000646,skos:exactMatch
+body_proper,UBERON:0013702,Squamous|Ciliary,epithelial cell:ciliary body,CL:0000066,skos:narrowMatch
+body_proper,UBERON:0013702,Squamous|Corneal,corneal epithelial cell,CL:0000575,skos:exactMatch
+body_proper,UBERON:0013702,Squamous|Eccrine,epithelial cell of sweat gland:eccrine,CL:1000448,skos:narrowMatch
+body_proper,UBERON:0013702,Squamous|HFSC,hair follicle cell:stem cell,CL:0002559,skos:narrowMatch
+body_proper,UBERON:0013702,Squamous|Keratinocyte_activated,keratinocyte:activated,CL:0000312,skos:narrowMatch
+body_proper,UBERON:0013702,Squamous|Keratinocyte_basal,keratinocyte:basal,CL:0000312,skos:narrowMatch
+body_proper,UBERON:0013702,Squamous|Keratinocyte_granular,keratinocyte:granular,CL:0000312,skos:narrowMatch
+body_proper,UBERON:0013702,Squamous|Keratinocyte_spinous,keratinocyte:spinous,CL:0000312,skos:narrowMatch
+body_proper,UBERON:0013702,Squamous|MHCII,epithelial cell:MHCII,CL:0000066,skos:narrowMatch
+body_proper,UBERON:0013702,Squamous|McSC,stem cell:melanocyte,CL:0000034,skos:narrowMatch
+body_proper,UBERON:0013702,Squamous|Myoepithelial,myoepithelial cell,CL:0000185,skos:exactMatch
+body_proper,UBERON:0013702,Squamous|Sebaceous,sebaceous gland cell,CL:2000021,skos:exactMatch
+body_proper,UBERON:0013702,Squamous|Trophoblast,trophoblast cell:villous/syncytial,CL:0000351,skos:narrowMatch
+body_proper,UBERON:0013702,Squamous|Umbrella,umbrella cell of urothelium,CL:4030056,skos:exactMatch
+body_proper,UBERON:0013702,Squamous|cTEC,cortical thymic epithelial cell,CL:0002364,skos:exactMatch
+body_proper,UBERON:0013702,T&NK|ILC,innate lymphoid cell,CL:0001065,skos:exactMatch
+body_proper,UBERON:0013702,T&NK|NK_CD16,"CD16-positive, CD56-dim natural killer cell, human",CL:0000939,skos:exactMatch
+body_proper,UBERON:0013702,T&NK|NK_CD56,"CD16-negative, CD56-bright natural killer cell, human",CL:0000938,skos:exactMatch
+body_proper,UBERON:0013702,T&NK|NK_CXCR6,natural killer cell:CXCR6,CL:0000623,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T&NK_HSP,lymphocyte:T/NK HSP,CL:0000542,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T&NK_ISG,lymphocyte:T/NK ISG,CL:0000542,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD4_CXCL13,"CD4-positive, alpha-beta T cell:CXCL13",CL:0000624,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD4_EM_Tfh,T follicular helper cell:effector memory,CL:0002038,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD4_EM_Th1,T-helper 1 cell:effector memory,CL:0000545,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD4_EM_Th17,T-helper 17 cell:effector memory,CL:0000899,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD4_EM_Th2,T-helper 2 cell:effector memory,CL:0000546,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD4_EM_Th22,T-helper 22 cell:effector memory,CL:0001042,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD4_EM_Treg,regulatory T cell:CD4 effector memory,CL:0000815,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD4_Eff_IFNG,"effector CD4-positive, alpha-beta T cell:IFNG",CL:0001044,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD4_Eff_IL13,"effector CD4-positive, alpha-beta T cell:IL13",CL:0001044,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD4_Eff_IL17,"effector CD4-positive, alpha-beta T cell:IL17",CL:0001044,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD4_N&CM,"CD4-positive, alpha-beta T cell:naive/central memory",CL:0000624,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD4_RM_Th1,T-helper 1 cell:resident memory,CL:0000545,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD4_RM_Th17,T-helper 17 cell:resident memory,CL:0000899,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD4_RM_Treg,regulatory T cell:CD4 resident memory,CL:0000815,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD4_activated,"activated CD4-positive, alpha-beta T cell",CL:0000896,skos:exactMatch
+body_proper,UBERON:0013702,T&NK|T_CD8_EM,"effector memory CD8-positive, alpha-beta T cell",CL:0000913,skos:exactMatch
+body_proper,UBERON:0013702,T&NK|T_CD8_EMRA,"effector memory CD8-positive, alpha-beta T cell, terminally differentiated",CL:0001062,skos:exactMatch
+body_proper,UBERON:0013702,T&NK|T_CD8_KLRC2,"CD8-positive, alpha-beta T cell:KLRC2",CL:0000625,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD8_MHCII,"CD8-positive, alpha-beta T cell:MHCII",CL:0000625,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD8_N&CM,"CD8-positive, alpha-beta T cell:naive/central memory",CL:0000625,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD8_RM,"CD8-positive, alpha-beta memory T cell:resident memory",CL:0000909,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_CD8_activated,"activated CD8-positive, alpha-beta T cell",CL:0000906,skos:exactMatch
+body_proper,UBERON:0013702,T&NK|T_CD8_exhausted,"CD8-positive, alpha-beta T cell:exhausted",CL:0000625,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_MAIT,mucosal-associated invariant T cell,CL:0000940,skos:exactMatch
+body_proper,UBERON:0013702,T&NK|T_gdT_TRDV1,gamma-delta T cell:TRDV1,CL:0000798,skos:narrowMatch
+body_proper,UBERON:0013702,T&NK|T_gdT_TRDV2,gamma-delta T cell:TRDV2,CL:0000798,skos:narrowMatch

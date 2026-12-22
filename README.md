@@ -20,24 +20,30 @@ A project by [<img src="figures/statbiomed_logo.png" width="200" alt="StatBiomed
 
 ---
 
-Every dataset here has a paired H&E image. Label the cells once under one shared hierarchy, and
-those labels can train and test models that predict cell type directly from histology — across
-platforms (CODEX, Xenium, Visium HD, Atera) and across cancers.
+Every dataset here has a paired H&E image. Label the cells once under one shared hierarchy, and those labels can train and test models that predict cell type directly from histology — across platforms (CODEX, Xenium, Visium HD, Atera) and across cancers.
 
 ## 🎯 The goal
 
-Our goal is to label **10 million cells**. The 18 candidate datasets cover
-**1,075 sections or cores** and approximately **11.4 million cells**.
+Our goal is to label **10 million cells**. The 18 candidate datasets cover **1,075 sections or cores** and approximately **11.4 million cells**.
 
-> **Status (2026-12-22):** the dataset list and the hierarchy are ready for comments. The matrices
-> are being prepared.
+> **Status (2026-12-22):** the dataset list and the hierarchy are ready for comments. The matrices are being prepared.
+
+## 📂 Repository guide
+
+```text
+NucleiPheno-hku10M/
+├── README.md
+├── datasets.csv              Dataset catalogue and access details
+├── cell_type_hierarchy.csv   Accepted labels for submissions
+├── figures/                  Logos and hierarchy diagram
+└── references/               Atlas hierarchies, crosswalks and comparisons
+```
+
+Start with [datasets.csv](datasets.csv) to choose a dataset. Use [cell_type_hierarchy.csv](cell_type_hierarchy.csv) to assign labels at L0, L1 and L2.
 
 ## 🧪 Pick a dataset
 
-**The matrix type differs by platform.** Xenium, Atera and Visium HD give RNA counts (~5.2 M cells).
-CODEX gives protein marker intensities, not counts (~6.2 M cells) — methods built for RNA counts
-don't apply directly. You do not need the images to annotate; cell IDs and coordinates are enough
-to link every label back to its nucleus.
+**The matrix type differs by platform.** Xenium, Atera and Visium HD give RNA counts (~5.2 M cells). CODEX gives protein marker intensities, not counts (~6.2 M cells) — methods built for RNA counts don't apply directly. You do not need the images to annotate; cell IDs and coordinates are enough to link every label back to its nucleus.
 
 | Dataset | Pri. | Platform | Tissue | Data | Sec. | Cells |
 |---|:---:|---|---|---|---:|---:|
@@ -68,8 +74,7 @@ to link every label back to its nucleus.
 
 ## 🧬 Cell type hierarchy
 
-Three nested levels, broad to fine: **5 L0 · 10 L1 · 22 L2** classes. Malignant cells are split by
-lineage: `Tumor` (epithelial), `Tumor_str` (stromal) and `Tumor_neural` (neural).
+Three nested levels, broad to fine: **5 L0 · 10 L1 · 22 L2** classes. Malignant cells are split by lineage: `Tumor` (epithelial), `Tumor_str` (stromal) and `Tumor_neural` (neural).
 
 <div align="center">
 
@@ -77,13 +82,12 @@ lineage: `Tumor` (epithelial), `Tumor_str` (stromal) and `Tumor_neural` (neural)
 
 </div>
 
-The figure shows L1 `Tumor` as "Tumor_epi" — please write `Tumor` in your files. Full definitions:
-[`cell_type_hierarchy.csv`](cell_type_hierarchy.csv).
+The figure shows L1 `Tumor` as "Tumor_epi" — please write `Tumor` in your files. Full definitions: [`cell_type_hierarchy.csv`](cell_type_hierarchy.csv).
 
 | L0 | L1 | L2 |
 |---|---|---|
 | Epithelial | Tumor | DCIS, Tumor |
-| Epithelial | Epithelial | Alveolar, Epithelial,<br>Injury_epithelial, Myoepithelial |
+| Epithelial | Epithelial | Alveolar, Epithelial, Injury_epithelial, Myoepithelial |
 | Immune | T_cell | CD4_T, CD8_T, Tregs, NK |
 | Immune | B_Plasma | B_cell, Plasma |
 | Immune | Myeloid | DC, Macrophage, Neutrophil |
@@ -104,27 +108,26 @@ You can use any method and any marker list — just describe it briefly with you
 
 ### 🔗 Reference atlases
 
-Use [our hierarchy](cell_type_hierarchy.csv) for submissions. The comparisons below are optional
-and show how our classes relate to two external atlases.
+The files in [references/](references/) are optional. Choose a hierarchy to trace a cell type, a crosswalk to look up Cell Ontology (CL) terms, or a workbook to compare an atlas with NucleiPheno.
 
-**[PANGEA](https://pangeapy.org/)**
+| File | PANGEA | Pan-human Azimuth |
+|---|---|---|
+| Hierarchy (CSV) | [197 labels](references/pangea_hierarchy.csv) | [398 paths](references/pan_human_azimuth_hierarchy.csv) |
+| CL crosswalk (CSV) | [197 labels · draft](references/pangea-crosswalk.csv) | [446 labels · v1.1](references/pan-human-azimuth-crosswalk.csv) |
+| Comparison (XLSX) | [NucleiPheno vs PANGEA](references/NucleiPheno_vs_PANGEA_2026-12-22.xlsx) | [NucleiPheno vs Azimuth](references/NucleiPheno_vs_PanHumanAzimuth_2026-12-22.xlsx) |
 
-32 broad and 165 fine cell types across cancers, excluding malignant cells.
+#### PANGEA
 
-[Nature Methods (2026)](https://www.nature.com/articles/s41592-026-03295-4) · [PANGEA comparison (XLSX)](NucleiPheno_vs_PANGEA_2026-12-22.xlsx)
+[PANGEA](https://pangeapy.org/) covers 32 broad and 165 fine cell types across cancers, excluding malignant cells ([Nature Methods, 2026](https://www.nature.com/articles/s41592-026-03295-4)). Join the two CSVs on `Annotation_Label`. Some fine names recur under different broad classes.
 
-**[Pan-human Azimuth v1.1](https://apps.humanatlas.io/kg-explorer/ctann/pan-human-azimuth/v1.1)**
+**The PANGEA CL mappings are AI-generated drafts awaiting expert review.** The hierarchy flags 14 rows with `Needs_check = yes`. See `Mapping_note` for details.
 
-446 labels across tissues, used for automatic `azimuth_*` annotations in several datasets above.
+#### Pan-human Azimuth
 
-[bioRxiv (2026)](https://www.biorxiv.org/content/10.64898/2026.07.16.738997v1.full) · [Azimuth comparison (XLSX)](NucleiPheno_vs_PanHumanAzimuth_2026-12-22.xlsx)
+Several datasets use automatic `azimuth_*` annotations from Pan-human Azimuth ([bioRxiv, 2026](https://www.biorxiv.org/content/10.64898/2026.07.16.738997v1.full)).
 
-#### Looking up Cell Ontology terms
-
-The [Pan-human Azimuth crosswalk (CSV)](pan-human-azimuth-crosswalk.csv) maps 446 unique
-Azimuth labels (`Annotation_Label`) to 217 distinct Cell Ontology IDs (`CL_ID`). The first row
-contains the column names. Check `CL_Match` before treating a label as equivalent to an ontology
-term. Only 192 mappings are exact, while 253 are narrower and 1 is broader.
+- **Hierarchy.** The [panhumanpy 1.0.0](https://github.com/satijalab/panhumanpy) hierarchy contains 398 paths. Use `L1`–`L8` to follow a branch, or `azimuth_broad`, `azimuth_medium` and `azimuth_fine` for 13, 85 and 291 classes, respectively, including `Unassigned`.
+- **Crosswalk.** The [HRA v1.1 crosswalk](https://apps.humanatlas.io/kg-explorer/ctann/pan-human-azimuth/v1.1) maps 446 labels (`Annotation_Label`) to 217 distinct CL IDs (`CL_ID`). Check `CL_Match` for the relationship. There are 192 exact, 253 narrow and 1 broad match.
 
 ## 📤 How to submit
 
@@ -133,9 +136,9 @@ Submit one CSV per dataset, named `<dataset_id>__<your_name>.csv`:
 | Column | Required | Content |
 |---|---|---|
 | `cell_id` | yes | Unchanged from the matrix |
-| `L0`, `L1`, `L2` | yes | Broad, coarse and fine labels.<br>L1 and L2 can be empty. |
+| `L0`, `L1`, `L2` | yes | Broad, coarse and fine labels. L1 and L2 can be empty. |
 | `confidence` | no | 0 to 1 |
-| `note` | no | Free text, e.g. the cell type<br>behind `Other` |
+| `note` | no | Free text, e.g. the cell type behind `Other` |
 
 ```csv
 cell_id,L0,L1,L2,confidence,note
@@ -148,9 +151,7 @@ Where to send the files, the timeline and the evaluation will be announced here.
 
 ## 📄 Data use
 
-Each dataset keeps the licence and citation terms of its source (see `source` in `datasets.csv`).
-Please do not redistribute datasets whose `access` is not `public`. Large matrices stay on the
-server and are not stored in this repository.
+Each dataset keeps the licence and citation terms of its source (see `source` in `datasets.csv`). Please do not redistribute datasets whose `access` is not `public`. Large matrices stay on the server and are not stored in this repository.
 
 ## 📬 Contact
 
