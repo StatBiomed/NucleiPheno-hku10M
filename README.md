@@ -1,5 +1,7 @@
 # NucleiPheno-hku10M
 
+*Nuclei Phenotyping Ensemble Corpus with Uncertainty Estimation*
+
 A shared effort to annotate cell types in spatial-omics data under one hierarchy. Every dataset has a paired H&E image, so the labels can later train and test models that predict cell types from histology.
 
 **Goal:** 10 million cells with consistent labels. The candidate list has 18 datasets, 1,075 sections or cores, and about 11.4 M cells.
