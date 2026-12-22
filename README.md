@@ -112,11 +112,13 @@ Our hierarchy isn't built in isolation — it's cross-walked against two externa
 references, so classes here can be related back to the wider field:
 
 - [**PANGEA**](https://pangeapy.org/) — a pan-cancer atlas with 32 broad / 165 fine cell types (no
-  tumour class; malignant cells are excluded when building the atlas). Mapping:
+  tumour class; malignant cells are excluded when building the atlas). Paper:
+  [Nature Methods (2026)](https://www.nature.com/articles/s41592-026-03295-4). Mapping:
   [`NucleiPheno_vs_PANGEA_2026-12-22.xlsx`](NucleiPheno_vs_PANGEA_2026-12-22.xlsx).
 - [**Pan-human Azimuth v1.1**](https://apps.humanatlas.io/kg-explorer/ctann/pan-human-azimuth/v1.1) —
   the Human Reference Atlas's organism-wide reference (446 labels mapped to Cell Ontology terms).
-  This is the model behind the automatic `azimuth_*` labels on several datasets above. Crosswalk:
+  This is the model behind the automatic `azimuth_*` labels on several datasets above. Paper:
+  [bioRxiv (2026)](https://www.biorxiv.org/content/10.64898/2026.07.16.738997v1.full). Crosswalk:
   [`pan-human-azimuth-crosswalk.xlsx`](pan-human-azimuth-crosswalk.xlsx); our mapping against it:
   [`NucleiPheno_vs_PanHumanAzimuth_2026-12-22.xlsx`](NucleiPheno_vs_PanHumanAzimuth_2026-12-22.xlsx).
 
