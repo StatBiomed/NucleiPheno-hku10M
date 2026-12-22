@@ -1,0 +1,5 @@
+scripts/local_paths.yaml
+__pycache__/
+*.pyc
+exports/
+*.h5ad

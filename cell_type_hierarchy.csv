@@ -1,0 +1,23 @@
+L0,L1,L2,definition
+Epithelial,Tumor,DCIS,Ductal carcinoma in situ (breast)
+Epithelial,Tumor,Tumor,"Malignant epithelial cells (carcinoma), other than DCIS"
+Epithelial,Epithelial,Alveolar,AT1 and AT2 cells (lung)
+Epithelial,Epithelial,Epithelial,"Non-malignant epithelium: basal, secretory, goblet, enterocyte, ciliated"
+Epithelial,Epithelial,Injury_epithelial,Injured or transitional lung epithelium (e.g. KRT5-/KRT17+)
+Epithelial,Epithelial,Myoepithelial,Breast myoepithelial cells
+Immune,T_cell,CD4_T,"Helper / CD4 T cells, not Treg"
+Immune,T_cell,CD8_T,Cytotoxic / CD8 T cells
+Immune,T_cell,Tregs,Regulatory T cells
+Immune,T_cell,NK,NK and NK/NKT cells
+Immune,B_Plasma,B_cell,B cells
+Immune,B_Plasma,Plasma,Plasma cells
+Immune,Myeloid,DC,"All dendritic cells, including pDC and Langerhans cells"
+Immune,Myeloid,Macrophage,"Macrophages and monocytes, all states"
+Immune,Myeloid,Neutrophil,"Neutrophils only, not mast cells or basophils"
+Stromal,Tumor_str,Tumor_str,Malignant cells of stromal lineage (e.g. GIST)
+Stromal,Stromal,Fibroblast,Tissue fibroblasts
+Stromal,Stromal,Myofibroblast,Myofibroblasts and activated or proliferating fibroblasts
+Stromal,Stromal,Stromal,CAF or stromal cells that cannot be assigned to Fibroblast or Myofibroblast
+Endothelial,Endothelial,Endothelial,Blood and lymphatic endothelial cells
+Neural,Tumor_neural,Tumor_neural,Malignant cells of neural lineage (glioma)
+Neural,Neural,Neural,"Non-malignant neural cells: neurons, astrocytes, oligodendrocytes, enteric glia"

@@ -1,0 +1,36 @@
+# Copy this file to local_paths.yaml (gitignored) and fill in real paths.
+# Only datasets with their own 10x cell-group -> L0/L1/L2 mapping need label_csv.
+#
+# Ready now (10x annotation + mapping already done):
+atera_breast_dcis:
+  outs_dir: /path/to/Atera/BRCA/outs
+  label_csv: /path/to/Atera/BRCA/validation/hist2pheno_labels.csv
+  label_join_col: cell_group  # confirm against the actual column name
+
+atera_cervix_scc:
+  outs_dir: /path/to/Atera/CC/outs
+  label_csv: /path/to/Atera/CC/validation/hist2pheno_labels.csv
+  label_join_col: cell_group
+
+# Same 10x imaging-platform format, also already mapped to L0/L1/L2 -- good next
+# candidates once BRCA/CC are confirmed to export cleanly:
+xenium_pancreas:
+  outs_dir: /path/to/Xenium/PDAC/outs
+  label_csv: /path/to/Xenium/PDAC/validation/hist2pheno_labels.csv
+  label_join_col: cell_group
+
+xenium5k_ovary:
+  outs_dir: /path/to/Xenium5k/OC/outs
+  label_csv: /path/to/Xenium5k/OC/validation/hist2pheno_labels.csv
+  label_join_col: cell_group
+
+xenium5k_lymphnode:
+  outs_dir: /path/to/Xenium5k/LN/outs
+  label_csv: /path/to/Xenium5k/LN/validation/hist2pheno_labels.csv
+  label_join_col: cell_group
+
+# Not ready: no expert labels yet, and nuclei image features not extracted
+# (atera_breast_tnbc_ff, atera_crc_ff, atera_brain_normal_ff, atera_kidney_normal).
+# These only have 10x automatic Azimuth cell types for now -- export once the
+# L0/L1/L2 mapping exists, or export unlabelled first if you want the matrix
+# and coordinates staged ahead of annotation.
