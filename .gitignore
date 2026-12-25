@@ -6,6 +6,7 @@ internal_notes.md
 local_backup/
 scripts/export_to_h5ad.py
 scripts/local_paths.example.yaml
+data/
 
 
 # Byte-compiled / optimized / DLL files
