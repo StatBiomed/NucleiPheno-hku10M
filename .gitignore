@@ -4,7 +4,9 @@ exports/
 *.h5ad
 internal_notes.md
 local_backup/
-scripts/
+scripts/export_to_h5ad.py
+scripts/local_paths.example.yaml
+
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
